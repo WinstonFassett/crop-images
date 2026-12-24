@@ -1,4 +1,5 @@
 import React from 'react';
+import { TriangleAlertIcon } from 'lucide-react';
 
 interface Dimensions {
   width: number;
@@ -38,11 +39,11 @@ export const CropInfoDisplay = React.memo(function CropInfoDisplay({
         
         <span>
           Quality: <span 
-            className={`font-medium ${qualityCritical ? 'text-red-500' : qualityWarning ? 'text-yellow-500' : 'text-green-500'}`}
+            className={`font-medium ${qualityCritical ? 'text-red-700 dark:text-red-400' : qualityWarning ? 'text-yellow-700 dark:text-yellow-400' : 'text-green-700 dark:text-green-400'}`}
           >
             {(qualityRatio * 100).toFixed(0)}%
-            {qualityWarning && !qualityCritical && ' ⚠️ Low resolution'}
-            {qualityCritical && ' ⚠️ Very low resolution'}
+            {qualityWarning && !qualityCritical && <> <TriangleAlertIcon className="inline h-4 w-4 align-text-bottom" aria-hidden="true" /> Low resolution</>}
+            {qualityCritical && <> <TriangleAlertIcon className="inline h-4 w-4 align-text-bottom" aria-hidden="true" /> Very low resolution</>}
           </span>
         </span>
       </div>

@@ -314,7 +314,7 @@ export function SettingsPanel({ profiles }: SettingsPanelProps) {
           className="w-full bg-primary text-primary-foreground hover:bg-primary/90 font-bold py-2 px-4 rounded text-sm transition-colors shadow-sm"
           disabled={uploadedFiles.length === 0 || isCropping}
         >
-          {isCropping ? '✂️ Processing...' : '✂️ Crop All Images'}
+          {isCropping ? 'Processing...' : 'Crop All Images'}
         </Button>
         
         {/* Use the ProgressDisplay component for task progress */}
@@ -326,7 +326,7 @@ export function SettingsPanel({ profiles }: SettingsPanelProps) {
             onClick={downloadAllCroppedImages}
             className="w-full bg-white hover:bg-gray-100 dark:bg-gray-900 dark:hover:bg-gray-800 text-gray-900 dark:text-gray-100 font-bold py-3 px-4 border-2 border-gray-700 dark:border-gray-300 rounded text-base"
           >
-            💾 Download All Images
+            Download All Images
           </Button>
         )}
       </div>

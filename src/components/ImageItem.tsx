@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { XIcon } from 'lucide-react';
 import { ImageCropperTab } from './ImageCropperTab';
 import { ImageResultTab } from './ImageResultTab';
 import { CropInfoDisplay } from './CropInfoDisplay';
@@ -142,10 +143,11 @@ export function ImageItem({
                 removeImage(index);
               }
             }}
-            className="text-gray-500 hover:text-red-500 dark:text-gray-400 dark:hover:text-red-400 p-1"
+            className="rounded text-gray-500 hover:text-red-600 dark:text-gray-400 dark:hover:text-red-400 p-1 outline-none focus-visible:ring-2 focus-visible:ring-gray-900 dark:focus-visible:ring-gray-100"
             title="Remove"
+            aria-label="Remove image"
           >
-            ❌
+            <XIcon className="h-5 w-5" aria-hidden="true" />
           </button>
         </div>
       </div>
@@ -174,7 +176,7 @@ export function ImageItem({
             }`}
             onClick={() => setActiveTab('crop')}
           >
-            ✂️ Crop
+            Crop
           </button>
           <button
             className={`flex-1 py-2 text-center font-medium text-sm ${
@@ -184,7 +186,7 @@ export function ImageItem({
             }`}
             onClick={() => setActiveTab('result')}
           >
-            🖼️ Result
+            Result
           </button>
         </div>
 
