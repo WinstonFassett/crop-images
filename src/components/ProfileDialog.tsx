@@ -49,7 +49,7 @@ export function ProfileDialog({ profiles }: ProfileDialogProps) {
   };
 
   return (
-    <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 p-4">
+    <div className="fixed inset-0 bg-gray-950/60 flex items-center justify-center z-50 p-4">
       <div className="bg-white dark:bg-gray-900 rounded-lg shadow-xl max-w-2xl w-full max-h-[90vh] overflow-hidden">
         <div className="p-6 border-b border-gray-200 dark:border-gray-700">
           <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-100">Crop Profiles</h2>
@@ -68,7 +68,7 @@ export function ProfileDialog({ profiles }: ProfileDialogProps) {
                 value={newProfileName}
                 onChange={(e) => setNewProfileName(e.target.value)}
                 placeholder="Profile name"
-                className="flex-1 p-2 border border-gray-300 dark:border-gray-600 rounded bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100"
+                className="flex-1 p-2 border border-gray-400 dark:border-gray-500 rounded bg-white dark:bg-gray-950 text-gray-900 dark:text-gray-100"
               />
               <button
                 onClick={handleSaveProfile}
@@ -80,7 +80,7 @@ export function ProfileDialog({ profiles }: ProfileDialogProps) {
               <button
                 onClick={handleCreateProfile}
                 disabled={!newProfileName.trim()}
-                className="border border-gray-500 bg-white hover:bg-gray-100 text-gray-900 dark:bg-gray-900 dark:hover:bg-gray-800 dark:text-gray-100 font-bold py-2 px-4 rounded disabled:opacity-50"
+                className="border-2 border-primary bg-white hover:bg-primary/10 dark:bg-transparent dark:hover:bg-primary/15 text-primary-ink font-bold py-2 px-4 rounded disabled:opacity-50"
               >
                 Create Empty
               </button>
@@ -90,7 +90,7 @@ export function ProfileDialog({ profiles }: ProfileDialogProps) {
           {/* AI Profile Generation */}
           <div className="mb-6 p-4 bg-gray-50 dark:bg-gray-800 rounded-lg">
             <h3 className="text-lg font-bold text-gray-900 dark:text-gray-100 mb-2">AI Profile Generation</h3>
-            <p className="text-gray-600 dark:text-gray-400 mb-2">
+            <p className="text-gray-600 dark:text-gray-300 mb-2">
               Let AI generate crop profiles based on your description.
             </p>
             <button
@@ -113,7 +113,7 @@ export function ProfileDialog({ profiles }: ProfileDialogProps) {
                     key={profile._id}
                     className={`p-3 rounded-lg border ${
                       selectedProfile === profile._id
-                        ? 'border-gray-900 bg-gray-50 dark:border-gray-100 dark:bg-gray-800'
+                        ? 'border-primary bg-primary/5 dark:bg-primary/10'
                         : 'border-gray-200 dark:border-gray-700'
                     }`}
                   >
@@ -124,7 +124,7 @@ export function ProfileDialog({ profiles }: ProfileDialogProps) {
                             type="text"
                             value={editingProfileName}
                             onChange={(e) => setEditingProfileName(e.target.value)}
-                            className="flex-1 p-2 border border-gray-300 dark:border-gray-600 rounded bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100"
+                            className="flex-1 p-2 border border-gray-400 dark:border-gray-500 rounded bg-white dark:bg-gray-950 text-gray-900 dark:text-gray-100"
                             autoFocus
                           />
                           <button

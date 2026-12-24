@@ -23,7 +23,7 @@ export function GenerateProfilesDialog() {
   };
 
   return (
-    <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 p-4">
+    <div className="fixed inset-0 bg-gray-950/60 flex items-center justify-center z-50 p-4">
       <div className="bg-white dark:bg-gray-900 rounded-lg shadow-xl max-w-lg w-full">
         <div className="p-6 border-b border-gray-200 dark:border-gray-700">
           <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-100">AI Profile Generator</h2>
@@ -41,7 +41,7 @@ export function GenerateProfilesDialog() {
               value={prompt}
               onChange={(e) => setPrompt(e.target.value)}
               placeholder="Example: I need profiles for social media posts including Instagram square, Facebook cover, Twitter header, and Pinterest tall images."
-              className="w-full p-3 border border-gray-300 dark:border-gray-600 rounded bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100 h-32"
+              className="w-full p-3 border border-gray-400 dark:border-gray-500 rounded bg-white dark:bg-gray-950 text-gray-900 dark:text-gray-100 h-32"
             />
           </div>
           

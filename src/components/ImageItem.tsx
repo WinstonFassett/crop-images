@@ -83,11 +83,11 @@ export function ImageItem({
                 if (e.key === 'Escape') setEditingName(null);
               }}
               autoFocus
-              className="w-64 p-2 text-lg font-medium border border-gray-300 dark:border-gray-600 rounded"
+              className="w-64 p-2 text-lg font-medium border border-gray-400 dark:border-gray-500 rounded bg-white dark:bg-gray-950 text-gray-900 dark:text-gray-100"
             />
           ) : (
             <span 
-              className="text-lg font-medium cursor-pointer hover:text-gray-600 dark:hover:text-gray-300 hover:underline active:text-gray-600 dark:active:text-gray-300 whitespace-normal " 
+              className="text-lg font-medium cursor-pointer hover:text-primary-ink hover:underline active:text-primary-ink whitespace-normal " 
               title="Click to edit filename"
               onClick={() => setEditingName(index)}
             >
@@ -98,7 +98,7 @@ export function ImageItem({
         <div className="flex space-x-2">
           {/* Profile Selector */}
           <select
-            className="text-sm border border-gray-300 dark:border-gray-600 rounded p-1"
+            className="text-sm border border-gray-400 dark:border-gray-500 rounded p-1 bg-white dark:bg-gray-950 text-gray-900 dark:text-gray-100"
             onChange={(e) => {
               const profileId = e.target.value;
               if (profileId === 'free') {
@@ -143,7 +143,7 @@ export function ImageItem({
                 removeImage(index);
               }
             }}
-            className="rounded text-gray-500 hover:text-red-600 dark:text-gray-400 dark:hover:text-red-400 p-1 outline-none focus-visible:ring-2 focus-visible:ring-gray-900 dark:focus-visible:ring-gray-100"
+            className="rounded text-gray-500 hover:text-red-600 dark:text-gray-400 dark:hover:text-red-400 p-1 outline-none focus-visible:ring-2 focus-visible:ring-primary"
             title="Remove"
             aria-label="Remove image"
           >

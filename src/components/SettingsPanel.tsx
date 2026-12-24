@@ -136,7 +136,7 @@ export function SettingsPanel({ profiles }: SettingsPanelProps) {
             <select
               value={selectedProfile || ''}
               onChange={(e) => setSelectedProfile(e.target.value)}
-              className="flex-1 p-2 border border-gray-300 dark:border-gray-600 rounded text-gray-700 dark:text-gray-300 bg-white dark:bg-gray-800"
+              className="flex-1 p-2 border border-gray-400 dark:border-gray-500 rounded text-gray-700 dark:text-gray-300 bg-white dark:bg-gray-950 focus-visible:outline-2 focus-visible:outline-primary"
             >
               <option key="custom" value="">Custom</option>
               {profiles.map((profile) => (
@@ -164,7 +164,7 @@ export function SettingsPanel({ profiles }: SettingsPanelProps) {
                 type="number"
                 value={settings.minWidth}
                 onChange={(e) => updateSetting('minWidth', Number(e.target.value))}
-                className="w-full p-2 border border-gray-300 dark:border-gray-600 rounded text-gray-700 dark:text-gray-300 bg-white dark:bg-gray-800"
+                className="w-full p-2 border border-gray-400 dark:border-gray-500 rounded text-gray-700 dark:text-gray-300 bg-white dark:bg-gray-950 focus-visible:outline-2 focus-visible:outline-primary"
               />
             </div>
             <div>
@@ -173,7 +173,7 @@ export function SettingsPanel({ profiles }: SettingsPanelProps) {
                 type="number"
                 value={settings.maxWidth}
                 onChange={(e) => updateSetting('maxWidth', Number(e.target.value))}
-                className="w-full p-2 border border-gray-300 dark:border-gray-600 rounded text-gray-700 dark:text-gray-300 bg-white dark:bg-gray-800"
+                className="w-full p-2 border border-gray-400 dark:border-gray-500 rounded text-gray-700 dark:text-gray-300 bg-white dark:bg-gray-950 focus-visible:outline-2 focus-visible:outline-primary"
               />
             </div>
             <div>
@@ -182,7 +182,7 @@ export function SettingsPanel({ profiles }: SettingsPanelProps) {
                 type="number"
                 value={settings.minHeight}
                 onChange={(e) => updateSetting('minHeight', Number(e.target.value))}
-                className="w-full p-2 border border-gray-300 dark:border-gray-600 rounded text-gray-700 dark:text-gray-300 bg-white dark:bg-gray-800"
+                className="w-full p-2 border border-gray-400 dark:border-gray-500 rounded text-gray-700 dark:text-gray-300 bg-white dark:bg-gray-950 focus-visible:outline-2 focus-visible:outline-primary"
               />
             </div>
             <div>
@@ -191,7 +191,7 @@ export function SettingsPanel({ profiles }: SettingsPanelProps) {
                 type="number"
                 value={settings.maxHeight}
                 onChange={(e) => updateSetting('maxHeight', Number(e.target.value))}
-                className="w-full p-2 border border-gray-300 dark:border-gray-600 rounded text-gray-700 dark:text-gray-300 bg-white dark:bg-gray-800"
+                className="w-full p-2 border border-gray-400 dark:border-gray-500 rounded text-gray-700 dark:text-gray-300 bg-white dark:bg-gray-950 focus-visible:outline-2 focus-visible:outline-primary"
               />
             </div>
           </div>
@@ -245,7 +245,7 @@ export function SettingsPanel({ profiles }: SettingsPanelProps) {
               <select
                 value={settings.standardAspectRatio}
                 onChange={(e) => updateSetting('standardAspectRatio', e.target.value)}
-                className="w-full p-1 border-2 border-gray-700 dark:border-gray-300 rounded text-sm"
+                className="w-full p-1 border-2 border-gray-400 dark:border-gray-500 rounded text-sm bg-white dark:bg-gray-950 text-gray-900 dark:text-gray-100"
               >
                 <option key="1:1" value="1:1">Square (1:1)</option>
                 <option key="16:9" value="16:9">Widescreen (16:9)</option>
@@ -277,7 +277,7 @@ export function SettingsPanel({ profiles }: SettingsPanelProps) {
                         setNumerator(num);
                         updateCustomRatio(num, denominator);
                       }}
-                      className="w-1/2 p-1 border-2 border-gray-700 dark:border-gray-300 rounded text-sm"
+                      className="w-1/2 p-1 border-2 border-gray-400 dark:border-gray-500 rounded text-sm bg-white dark:bg-gray-950 text-gray-900 dark:text-gray-100"
                     />
                     <span className="text-gray-900 dark:text-gray-100">:</span>
                     <input
@@ -290,7 +290,7 @@ export function SettingsPanel({ profiles }: SettingsPanelProps) {
                         setDenominator(denom);
                         updateCustomRatio(numerator, denom);
                       }}
-                      className="w-1/2 p-1 border-2 border-gray-700 dark:border-gray-300 rounded text-sm"
+                      className="w-1/2 p-1 border-2 border-gray-400 dark:border-gray-500 rounded text-sm bg-white dark:bg-gray-950 text-gray-900 dark:text-gray-100"
                     />
                   </div>
                   <p className="text-xs text-gray-500 mt-1">Enter width:height (e.g., 16:9)</p>
@@ -324,7 +324,7 @@ export function SettingsPanel({ profiles }: SettingsPanelProps) {
           <Button
             size="lg"
             onClick={downloadAllCroppedImages}
-            className="w-full bg-white hover:bg-gray-100 dark:bg-gray-900 dark:hover:bg-gray-800 text-gray-900 dark:text-gray-100 font-bold py-3 px-4 border-2 border-gray-700 dark:border-gray-300 rounded text-base"
+            className="w-full bg-white hover:bg-primary/10 dark:bg-transparent dark:hover:bg-primary/15 text-primary-ink font-bold py-3 px-4 border-2 border-primary rounded text-base"
           >
             Download All Images
           </Button>

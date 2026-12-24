@@ -30,7 +30,7 @@ export function ImageResultTab({ index, originalFile, imageNames }: ImageResultT
       {isLoading ? (
         <div className="flex justify-center items-center h-64">
           <div className="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-gray-500"></div>
-          <div className="ml-3 text-gray-600 dark:text-gray-400">Generating crop result...</div>
+          <div className="ml-3 text-gray-600 dark:text-gray-300">Generating crop result...</div>
         </div>
       ) : croppedImage ? (
         <div className="flex flex-col items-center justify-center">
@@ -53,7 +53,7 @@ export function ImageResultTab({ index, originalFile, imageNames }: ImageResultT
       ) : (
         <div className="flex flex-col items-center justify-center h-64">
           <div className="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-gray-500 mb-3"></div>
-          <div className="text-gray-600 dark:text-gray-400 mb-4">Preparing crop result...</div>
+          <div className="text-gray-600 dark:text-gray-300 mb-4">Preparing crop result...</div>
           <button
             onClick={() => {
               // Manually trigger crop generation if it's stuck

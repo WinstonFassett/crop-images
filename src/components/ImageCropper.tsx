@@ -28,10 +28,10 @@ export default function ImageCropper() {
       <div className="relative z-10 p-4">
         <div className="max-w-7xl mx-auto">
           {/* Header */}
-          <div className="bg-white dark:bg-gray-900 rounded-lg border border-gray-200 dark:border-gray-700 p-6 mb-6 shadow-lg relative">
+          <div className="bg-primary text-primary-foreground dark:bg-gray-900 dark:text-gray-100 rounded-lg border border-primary dark:border-gray-700 p-6 mb-6 shadow-lg relative">
             <div className="flex items-center justify-between">
               <div className="flex-1">
-                <h1 className="text-4xl font-black mb-0 text-gray-900 dark:text-gray-100">Image Cropper</h1>
+                <h1 className="text-4xl font-black mb-0">Image Cropper</h1>
               </div>
               <ThemeToggle />
             </div>
