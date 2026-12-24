@@ -26,7 +26,7 @@ export function GenerateProfilesDialog() {
     <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 p-4">
       <div className="bg-white dark:bg-gray-900 rounded-lg shadow-xl max-w-lg w-full">
         <div className="p-6 border-b border-gray-200 dark:border-gray-700">
-          <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-100">🤖 AI Profile Generator</h2>
+          <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-100">AI Profile Generator</h2>
           <p className="text-gray-600 dark:text-gray-400">
             Describe the types of crops you need, and AI will generate appropriate profiles.
           </p>

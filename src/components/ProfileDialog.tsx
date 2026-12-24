@@ -52,7 +52,7 @@ export function ProfileDialog({ profiles }: ProfileDialogProps) {
     <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 p-4">
       <div className="bg-white dark:bg-gray-900 rounded-lg shadow-xl max-w-2xl w-full max-h-[90vh] overflow-hidden">
         <div className="p-6 border-b border-gray-200 dark:border-gray-700">
-          <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-100">📋 Crop Profiles</h2>
+          <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-100">Crop Profiles</h2>
           <p className="text-gray-600 dark:text-gray-400">
             Create and manage reusable cropping profiles to maintain consistency across multiple images.
           </p>

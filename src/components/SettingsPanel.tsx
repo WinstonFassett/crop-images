@@ -115,7 +115,7 @@ export function SettingsPanel({ profiles }: SettingsPanelProps) {
     <div className="sticky top-4 space-y-4 max-h-[calc(100vh-2rem)] overflow-y-auto">
       {/* Upload */}
       <div className="bg-white dark:bg-gray-900 rounded-lg border border-gray-200 dark:border-gray-700 p-4 shadow-md">
-        <h2 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-4">📤 Upload Images</h2>
+        <h2 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-4">Upload Images</h2>
           <input
             type="file"
             accept="image/*"
@@ -127,7 +127,7 @@ export function SettingsPanel({ profiles }: SettingsPanelProps) {
 
       {/* Crop Settings */}
       <div className="bg-white dark:bg-gray-900 rounded-lg border border-gray-200 dark:border-gray-700 p-4 shadow-md">
-        <h2 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-4">⚙️ Settings</h2>
+        <h2 className="text-xl font-bold text-gray-900 dark:text-gray-100 mb-4">Settings</h2>
         
         {/* Profiles */}
         <div className="mb-4">
