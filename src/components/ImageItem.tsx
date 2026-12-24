@@ -86,7 +86,7 @@ export function ImageItem({
             />
           ) : (
             <span 
-              className="text-lg font-medium cursor-pointer hover:text-blue-600 dark:hover:text-blue-400 hover:underline active:text-blue-600 dark:active:text-blue-400 whitespace-normal " 
+              className="text-lg font-medium cursor-pointer hover:text-gray-600 dark:hover:text-gray-300 hover:underline active:text-gray-600 dark:active:text-gray-300 whitespace-normal " 
               title="Click to edit filename"
               onClick={() => setEditingName(index)}
             >
@@ -169,7 +169,7 @@ export function ImageItem({
           <button
             className={`flex-1 py-2 text-center font-medium text-sm ${
               activeTab === 'crop'
-                ? 'bg-blue-500 text-white'
+                ? 'bg-primary text-primary-foreground'
                 : 'bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300'
             }`}
             onClick={() => setActiveTab('crop')}
@@ -179,7 +179,7 @@ export function ImageItem({
           <button
             className={`flex-1 py-2 text-center font-medium text-sm ${
               activeTab === 'result'
-                ? 'bg-blue-500 text-white'
+                ? 'bg-primary text-primary-foreground'
                 : 'bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300'
             }`}
             onClick={() => setActiveTab('result')}

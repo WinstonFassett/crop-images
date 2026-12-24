@@ -39,7 +39,7 @@ export function ProgressDisplay({
         <div 
           className={`h-2.5 rounded-full transition-all duration-300 ease-in-out ${
             status === 'failed' ? 'bg-red-500' : 
-            status === 'completed' ? 'bg-green-500' : 'bg-blue-500'
+            status === 'completed' ? 'bg-green-500' : 'bg-primary'
           }`}
           style={{ width: `${progress}%` }}
         />

@@ -60,7 +60,7 @@ export function ProfileDialog({ profiles }: ProfileDialogProps) {
         
         <div className="p-6 overflow-y-auto max-h-[60vh]">
           {/* Create New Profile */}
-          <div className="mb-6 p-4 bg-blue-50 dark:bg-gray-800 rounded-lg">
+          <div className="mb-6 p-4 bg-gray-50 dark:bg-gray-800 rounded-lg">
             <h3 className="text-lg font-bold text-gray-900 dark:text-gray-100 mb-2">Create New Profile</h3>
             <div className="flex gap-2">
               <input
@@ -73,14 +73,14 @@ export function ProfileDialog({ profiles }: ProfileDialogProps) {
               <button
                 onClick={handleSaveProfile}
                 disabled={!newProfileName.trim()}
-                className="bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded disabled:opacity-50"
+                className="bg-primary text-primary-foreground hover:bg-primary/90 font-bold py-2 px-4 rounded disabled:opacity-50"
               >
                 Save Current Settings
               </button>
               <button
                 onClick={handleCreateProfile}
                 disabled={!newProfileName.trim()}
-                className="bg-green-500 hover:bg-green-600 text-white font-bold py-2 px-4 rounded disabled:opacity-50"
+                className="border border-gray-500 bg-white hover:bg-gray-100 text-gray-900 dark:bg-gray-900 dark:hover:bg-gray-800 dark:text-gray-100 font-bold py-2 px-4 rounded disabled:opacity-50"
               >
                 Create Empty
               </button>
@@ -88,14 +88,14 @@ export function ProfileDialog({ profiles }: ProfileDialogProps) {
           </div>
           
           {/* AI Profile Generation */}
-          <div className="mb-6 p-4 bg-purple-50 dark:bg-gray-800 rounded-lg">
+          <div className="mb-6 p-4 bg-gray-50 dark:bg-gray-800 rounded-lg">
             <h3 className="text-lg font-bold text-gray-900 dark:text-gray-100 mb-2">AI Profile Generation</h3>
             <p className="text-gray-600 dark:text-gray-400 mb-2">
               Let AI generate crop profiles based on your description.
             </p>
             <button
               onClick={() => setShowPromptDialog(true)}
-              className="bg-purple-500 hover:bg-purple-600 text-white font-bold py-2 px-4 rounded w-full"
+              className="bg-primary text-primary-foreground hover:bg-primary/90 font-bold py-2 px-4 rounded w-full"
             >
               Generate Profiles with AI
             </button>
@@ -113,7 +113,7 @@ export function ProfileDialog({ profiles }: ProfileDialogProps) {
                     key={profile._id}
                     className={`p-3 rounded-lg border ${
                       selectedProfile === profile._id
-                        ? 'border-blue-500 bg-blue-50 dark:bg-blue-900 dark:bg-opacity-20'
+                        ? 'border-gray-900 bg-gray-50 dark:border-gray-100 dark:bg-gray-800'
                         : 'border-gray-200 dark:border-gray-700'
                     }`}
                   >
@@ -129,7 +129,7 @@ export function ProfileDialog({ profiles }: ProfileDialogProps) {
                           />
                           <button
                             onClick={() => handleRenameProfile(profile._id)}
-                            className="bg-green-500 hover:bg-green-600 text-white font-bold py-1 px-3 rounded text-sm"
+                            className="bg-primary text-primary-foreground hover:bg-primary/90 font-bold py-1 px-3 rounded text-sm"
                           >
                             Save
                           </button>
@@ -168,7 +168,7 @@ export function ProfileDialog({ profiles }: ProfileDialogProps) {
                                 setSelectedProfile(profile._id);
                                 setShowProfileDialog(false);
                               }}
-                              className="bg-blue-500 hover:bg-blue-600 text-white font-bold py-1 px-3 rounded text-sm"
+                              className="bg-primary text-primary-foreground hover:bg-primary/90 font-bold py-1 px-3 rounded text-sm"
                             >
                               Apply
                             </button>
