@@ -49,10 +49,10 @@ export function ProfileDialog({ profiles }: ProfileDialogProps) {
   };
 
   return (
-    <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 p-4">
+    <div className="fixed inset-0 bg-gray-950/60 flex items-center justify-center z-50 p-4">
       <div className="bg-white dark:bg-gray-900 rounded-lg shadow-xl max-w-2xl w-full max-h-[90vh] overflow-hidden">
         <div className="p-6 border-b border-gray-200 dark:border-gray-700">
-          <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-100">📋 Crop Profiles</h2>
+          <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-100">Crop Profiles</h2>
           <p className="text-gray-600 dark:text-gray-400">
             Create and manage reusable cropping profiles to maintain consistency across multiple images.
           </p>
@@ -60,7 +60,7 @@ export function ProfileDialog({ profiles }: ProfileDialogProps) {
         
         <div className="p-6 overflow-y-auto max-h-[60vh]">
           {/* Create New Profile */}
-          <div className="mb-6 p-4 bg-blue-50 dark:bg-gray-800 rounded-lg">
+          <div className="mb-6 p-4 bg-gray-50 dark:bg-gray-800 rounded-lg">
             <h3 className="text-lg font-bold text-gray-900 dark:text-gray-100 mb-2">Create New Profile</h3>
             <div className="flex gap-2">
               <input
@@ -68,19 +68,19 @@ export function ProfileDialog({ profiles }: ProfileDialogProps) {
                 value={newProfileName}
                 onChange={(e) => setNewProfileName(e.target.value)}
                 placeholder="Profile name"
-                className="flex-1 p-2 border border-gray-300 dark:border-gray-600 rounded bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100"
+                className="flex-1 p-2 border border-gray-400 dark:border-gray-500 rounded bg-white dark:bg-gray-950 text-gray-900 dark:text-gray-100"
               />
               <button
                 onClick={handleSaveProfile}
                 disabled={!newProfileName.trim()}
-                className="bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded disabled:opacity-50"
+                className="bg-primary text-primary-foreground hover:bg-primary/90 font-bold py-2 px-4 rounded disabled:opacity-50"
               >
                 Save Current Settings
               </button>
               <button
                 onClick={handleCreateProfile}
                 disabled={!newProfileName.trim()}
-                className="bg-green-500 hover:bg-green-600 text-white font-bold py-2 px-4 rounded disabled:opacity-50"
+                className="border-2 border-primary bg-white hover:bg-primary/10 dark:bg-transparent dark:hover:bg-primary/15 text-primary-ink font-bold py-2 px-4 rounded disabled:opacity-50"
               >
                 Create Empty
               </button>
@@ -88,14 +88,14 @@ export function ProfileDialog({ profiles }: ProfileDialogProps) {
           </div>
           
           {/* AI Profile Generation */}
-          <div className="mb-6 p-4 bg-purple-50 dark:bg-gray-800 rounded-lg">
+          <div className="mb-6 p-4 bg-gray-50 dark:bg-gray-800 rounded-lg">
             <h3 className="text-lg font-bold text-gray-900 dark:text-gray-100 mb-2">AI Profile Generation</h3>
-            <p className="text-gray-600 dark:text-gray-400 mb-2">
+            <p className="text-gray-600 dark:text-gray-300 mb-2">
               Let AI generate crop profiles based on your description.
             </p>
             <button
               onClick={() => setShowPromptDialog(true)}
-              className="bg-purple-500 hover:bg-purple-600 text-white font-bold py-2 px-4 rounded w-full"
+              className="bg-primary text-primary-foreground hover:bg-primary/90 font-bold py-2 px-4 rounded w-full"
             >
               Generate Profiles with AI
             </button>
@@ -113,7 +113,7 @@ export function ProfileDialog({ profiles }: ProfileDialogProps) {
                     key={profile._id}
                     className={`p-3 rounded-lg border ${
                       selectedProfile === profile._id
-                        ? 'border-blue-500 bg-blue-50 dark:bg-blue-900 dark:bg-opacity-20'
+                        ? 'border-primary bg-primary/5 dark:bg-primary/10'
                         : 'border-gray-200 dark:border-gray-700'
                     }`}
                   >
@@ -124,12 +124,12 @@ export function ProfileDialog({ profiles }: ProfileDialogProps) {
                             type="text"
                             value={editingProfileName}
                             onChange={(e) => setEditingProfileName(e.target.value)}
-                            className="flex-1 p-2 border border-gray-300 dark:border-gray-600 rounded bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100"
+                            className="flex-1 p-2 border border-gray-400 dark:border-gray-500 rounded bg-white dark:bg-gray-950 text-gray-900 dark:text-gray-100"
                             autoFocus
                           />
                           <button
                             onClick={() => handleRenameProfile(profile._id)}
-                            className="bg-green-500 hover:bg-green-600 text-white font-bold py-1 px-3 rounded text-sm"
+                            className="bg-primary text-primary-foreground hover:bg-primary/90 font-bold py-1 px-3 rounded text-sm"
                           >
                             Save
                           </button>
@@ -168,7 +168,7 @@ export function ProfileDialog({ profiles }: ProfileDialogProps) {
                                 setSelectedProfile(profile._id);
                                 setShowProfileDialog(false);
                               }}
-                              className="bg-blue-500 hover:bg-blue-600 text-white font-bold py-1 px-3 rounded text-sm"
+                              className="bg-primary text-primary-foreground hover:bg-primary/90 font-bold py-1 px-3 rounded text-sm"
                             >
                               Apply
                             </button>

@@ -29,8 +29,8 @@ export function ImageResultTab({ index, originalFile, imageNames }: ImageResultT
     <div className="p-4 bg-white dark:bg-gray-800 rounded-lg shadow-md">
       {isLoading ? (
         <div className="flex justify-center items-center h-64">
-          <div className="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-blue-500"></div>
-          <div className="ml-3 text-blue-500">Generating crop result...</div>
+          <div className="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-gray-500"></div>
+          <div className="ml-3 text-gray-600 dark:text-gray-300">Generating crop result...</div>
         </div>
       ) : croppedImage ? (
         <div className="flex flex-col items-center justify-center">
@@ -45,21 +45,21 @@ export function ImageResultTab({ index, originalFile, imageNames }: ImageResultT
           
           <button
             onClick={() => downloadCroppedImage(index)}
-            className="w-full bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded text-sm transition-colors"
+            className="w-full bg-primary text-primary-foreground hover:bg-primary/90 font-bold py-2 px-4 rounded text-sm transition-colors"
           >
             Download
           </button>
         </div>
       ) : (
         <div className="flex flex-col items-center justify-center h-64">
-          <div className="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-blue-500 mb-3"></div>
-          <div className="text-blue-500 mb-4">Preparing crop result...</div>
+          <div className="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-gray-500 mb-3"></div>
+          <div className="text-gray-600 dark:text-gray-300 mb-4">Preparing crop result...</div>
           <button
             onClick={() => {
               // Manually trigger crop generation if it's stuck
               generateCrop();
             }}
-            className="bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded text-sm transition-colors mt-4"
+            className="bg-primary text-primary-foreground hover:bg-primary/90 font-bold py-2 px-4 rounded text-sm transition-colors mt-4"
           >
             Retry Generation
           </button>

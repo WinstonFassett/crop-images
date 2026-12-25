@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { XIcon } from 'lucide-react';
 import { ImageCropperTab } from './ImageCropperTab';
 import { ImageResultTab } from './ImageResultTab';
 import { CropInfoDisplay } from './CropInfoDisplay';
@@ -82,11 +83,11 @@ export function ImageItem({
                 if (e.key === 'Escape') setEditingName(null);
               }}
               autoFocus
-              className="w-64 p-2 text-lg font-medium border border-gray-300 dark:border-gray-600 rounded"
+              className="w-64 p-2 text-lg font-medium border border-gray-400 dark:border-gray-500 rounded bg-white dark:bg-gray-950 text-gray-900 dark:text-gray-100"
             />
           ) : (
             <span 
-              className="text-lg font-medium cursor-pointer hover:text-blue-600 dark:hover:text-blue-400 hover:underline active:text-blue-600 dark:active:text-blue-400 whitespace-normal " 
+              className="text-lg font-medium cursor-pointer hover:text-primary-ink hover:underline active:text-primary-ink whitespace-normal " 
               title="Click to edit filename"
               onClick={() => setEditingName(index)}
             >
@@ -97,7 +98,7 @@ export function ImageItem({
         <div className="flex space-x-2">
           {/* Profile Selector */}
           <select
-            className="text-sm border border-gray-300 dark:border-gray-600 rounded p-1"
+            className="text-sm border border-gray-400 dark:border-gray-500 rounded p-1 bg-white dark:bg-gray-950 text-gray-900 dark:text-gray-100"
             onChange={(e) => {
               const profileId = e.target.value;
               if (profileId === 'free') {
@@ -142,10 +143,11 @@ export function ImageItem({
                 removeImage(index);
               }
             }}
-            className="text-gray-500 hover:text-red-500 dark:text-gray-400 dark:hover:text-red-400 p-1"
+            className="rounded text-gray-500 hover:text-red-600 dark:text-gray-400 dark:hover:text-red-400 p-1 outline-none focus-visible:ring-2 focus-visible:ring-primary"
             title="Remove"
+            aria-label="Remove image"
           >
-            ❌
+            <XIcon className="h-5 w-5" aria-hidden="true" />
           </button>
         </div>
       </div>
@@ -169,22 +171,22 @@ export function ImageItem({
           <button
             className={`flex-1 py-2 text-center font-medium text-sm ${
               activeTab === 'crop'
-                ? 'bg-blue-500 text-white'
+                ? 'bg-primary text-primary-foreground'
                 : 'bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300'
             }`}
             onClick={() => setActiveTab('crop')}
           >
-            ✂️ Crop
+            Crop
           </button>
           <button
             className={`flex-1 py-2 text-center font-medium text-sm ${
               activeTab === 'result'
-                ? 'bg-blue-500 text-white'
+                ? 'bg-primary text-primary-foreground'
                 : 'bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300'
             }`}
             onClick={() => setActiveTab('result')}
           >
-            🖼️ Result
+            Result
           </button>
         </div>
 

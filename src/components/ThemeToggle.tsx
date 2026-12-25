@@ -41,7 +41,7 @@ export const ThemeToggle = () => {
           <Button
             variant="outline"
             size="icon"
-            className=" flex bg-gray-500 items-center justify-center rounded-full bg-opacity-10 hover:bg-opacity-20"
+            className="flex items-center justify-center rounded-full bg-transparent border-white/50 text-white hover:bg-white/15 hover:text-white dark:bg-transparent dark:border-gray-500 dark:text-gray-100 dark:hover:bg-gray-800 dark:hover:text-gray-100"
             onClick={toggleTheme}
           >
             {theme === "dark" ? (
